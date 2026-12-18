@@ -1,0 +1,10 @@
+/home/jp/.config/nixpkgs/overlays
+/home/jp/.config/nixpkgs/overlays.nix
+/home/jp/Documents/cpp/cpp23-starter/.devenv/bootstrap/bootstrapLib.nix
+/home/jp/Documents/cpp/cpp23-starter/.devenv/bootstrap/default.nix
+/home/jp/Documents/cpp/cpp23-starter/.devenv/bootstrap/resolve-lock.nix
+/home/jp/Documents/cpp/cpp23-starter/.env
+/home/jp/Documents/cpp/cpp23-starter/devenv.local.nix
+/home/jp/Documents/cpp/cpp23-starter/devenv.lock
+/home/jp/Documents/cpp/cpp23-starter/devenv.nix
+/run/user/1000/devenv-3fcbc06/processes/native-manager.pid

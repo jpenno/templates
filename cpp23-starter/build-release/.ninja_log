@@ -1,0 +1,9 @@
+# ninja log v7
+1	245	1797555321187854064	CMakeFiles/cpp23_starter_lib.dir/src/greeting.cpp.o	b53dc6018d15cf07
+246	258	1797555321432911082	libcpp23_starter_lib.a	f36c68e8294ccd25
+1	614	1797555321189051746	CMakeFiles/cpp23_starter.dir/src/main.cpp.o	6ac798653cc20eca
+615	673	1797555321801850106	cpp23_starter	c15dcc2a3b9c5daa
+1	880	1797555321189190165	CMakeFiles/unit_tests.dir/tests/test_greeting.cpp.o	9969c1d8fedaa31
+881	972	1797555322158832051	unit_tests	f44f4f131a76adaf
+881	972	1797555322158832051	unit_tests-b12d07c_tests.cmake	f44f4f131a76adaf
+881	972	1797555322158832051	/home/jp/Documents/cpp/cpp23-starter/build-release/unit_tests-b12d07c_tests.cmake	f44f4f131a76adaf
