@@ -1,5 +1,0 @@
-add_test( [==[make_greeting handles an empty name]==] /home/jp/Documents/cpp/cpp23-starter/build-release/unit_tests [==[make_greeting handles an empty name]==]   [==[--order decl]==] )
-set_tests_properties( [==[make_greeting handles an empty name]==] PROPERTIES WORKING_DIRECTORY /home/jp/Documents/cpp/cpp23-starter/build-release SKIP_RETURN_CODE 4)
-add_test( [==[make_greeting returns a greeting for a name]==] /home/jp/Documents/cpp/cpp23-starter/build-release/unit_tests [==[make_greeting returns a greeting for a name]==]   [==[--order decl]==] )
-set_tests_properties( [==[make_greeting returns a greeting for a name]==] PROPERTIES WORKING_DIRECTORY /home/jp/Documents/cpp/cpp23-starter/build-release SKIP_RETURN_CODE 4)
-include("/home/jp/Documents/cpp/cpp23-starter/build-release/unit_test-list-b12d07c_tests.cmake")
