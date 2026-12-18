@@ -39,7 +39,8 @@
     cmake --build build
   '';
 
-  scripts.test.exec = ''
+  scripts.run-test.exec = ''
+    cmake --build build
     ctest --test-dir build --output-on-failure
   '';
 
